@@ -23,8 +23,7 @@ else:
     print("ODD")
     
 ## Output
-Enter a number: 10
+<img width="312" height="157" alt="Screenshot 2026-12-19 204935" src="https://github.com/user-attachments/assets/3ae64f25-9850-41ba-b7fe-32189798be11" />
 
-EVEN
 ## Result
 Thus, the Python program to check whether a given number is even or odd was executed successfully, and the output was verified.
